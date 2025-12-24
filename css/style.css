@@ -1,0 +1,43 @@
+
+body::before{
+    display: block;
+    content: '';
+    height: 80px;
+}
+.nav-link{
+    color: #fff;
+}
+.nav-link:hover{
+    color: gray;
+}
+#boxes .card{
+    min-height: 260px;
+}
+#image{
+    height: 300px;
+}
+#reactlogo{
+    height: 450px;
+}
+#instructor img{
+    height: 140px;
+    width: 100px;
+}
+
+@media(min-width: 768px){
+    #showcase img{
+    height: 470px;
+   
+}
+}
+
+/* #showcase img{
+    height: 460px;
+   
+} */
+
+@media(min-width: 768px){
+    .news-input{
+        width: 50%;
+    }
+}
